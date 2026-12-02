@@ -1,0 +1,14 @@
+EFFECTIVE ACCESS TIME CALCULATION
+
+TLB Lookup Time = 10.00 ns
+Memory Access Time = 80.00 ns
+
+For TLB Hit Ratio = 0.90
+EAT = 98.00 ns
+
+For TLB Hit Ratio = 0.75
+EAT = 110.00 ns
+
+COMPARISON
+Hit ratio 0.90 gives better performance.
+Difference = 12.00 ns
